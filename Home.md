@@ -15,7 +15,7 @@ I had to list all abilities that had a form of crowd control, list the projectil
 
 ![](https://puu.sh/74jz0/856af590ef.jpg)
 
-
+[Script Link](https://github.com/bolsilent/BoLScripts/blob/master/ccChainer.lua)
 
 
 ## Silent Brand
