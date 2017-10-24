@@ -17,3 +17,4 @@ It could be considered an AI I suppose, as It supported
 * Using Items and spells to heal your team mates so insure they didn't die
 * Buying Items
 
+[Example of the script in action](https://giant.gfycat.com/CaringDarkDiscus.gif)
