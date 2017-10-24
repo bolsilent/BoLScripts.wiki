@@ -5,8 +5,20 @@ Starting out I had no knowledge whatsoever of what scripting meant, and wrote my
 
 ![](https://i.imgur.com/y4cjO0o.jpg)
 
+## Silent Brand
+![](https://i.imgur.com/Rv94Kvj.png)
 
-## My biggest Project Ever
+Silent Brand was a script I spent a decent amount of time on which Included a bunch of features such as 
+* Smart Harass(attacking an enemy by using minions even if the enemy themselves is out of range)
+* Using your AoE abilities on as many enemies as possible for the best possible damage output
+* Gave tips on how to win your match up in the menu of the script(Taken from professional players games)
+* [Showed exactly how much damage your abilities would do over the enemies healthbar](https://gfycat.com/FlashyWastefulAllensbigearedbat)
+* [Smart "safety net" to keep enemies from getting close than you want](https://gfycat.com/ThirdSparseAtlanticsharpnosepuffer)
+* Auto Interrupting channeled spells from  enemies
+* Smart Ult which accounted for how much damage could be done to the enemy including using minions and enemy teammates to insure the most amount of damage was done. 
+
+
+## Fully Automated Gameplay
 The biggest and most rewarding(and frustrating) project I ever worked on was a script that was written with the main purpose being that you didn't have to play the game at all.
 It could be considered an AI I suppose, as It supported
 
