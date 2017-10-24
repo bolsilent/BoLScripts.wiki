@@ -7,4 +7,13 @@ Starting out I had no knowledge whatsoever of what scripting meant, and wrote my
 
 
 ## My biggest Project Ever
-![](https://gfycat.com/gifs/detail/CaringDarkDiscus)
+The biggest and most rewarding(and frustrating) project I ever worked on was a script that was written with the main purpose being that you didn't have to play the game at all.
+It could be considered an AI I suppose, as It supported
+
+* Attacking with every one of the 127 characters and all of their abilities
+* Walking around and following your teammates as a real player would
+* Intelligently run back to safety if hit by an enemy tower
+* Account for collision when casting abilities to assure the highest chance of hitting the enemies
+* Using Items and spells to heal your team mates so insure they didn't die
+* Buying Items
+
