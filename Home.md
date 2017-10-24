@@ -30,3 +30,15 @@ It could be considered an AI I suppose, as It supported
 * Buying Items
 
 [Example of the script in action](https://giant.gfycat.com/CaringDarkDiscus.gif)
+
+## First time working with Arrays
+One of the first projects I had decided would be an amazing tool, although I had extremely limited script knowledge at the time was tracking which enemy characters were unable to move, and then checking if your character had some form of crowd control to keep the enemy locked down and unable to move for even longer.
+The script was terribly optimized but from the trials I gave it, it worked EXTREMELY well
+Getting 20+ kills both games I tried it out on.
+I had to list all abilities that had a form of crowd control, list the projectiles speed, delay, range, width, if it would stop when hitting a minion, and if it was a skill shot or targeted ability.
+
+![](https://puu.sh/75hgH/8873ac11c5.jpg)
+
+![](https://puu.sh/74jz0/856af590ef.jpg)
+
+
